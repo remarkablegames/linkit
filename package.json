@@ -18,7 +18,7 @@
   "homepage": "https://remarkablegames.org/linkit/",
   "dependencies": {
     "@tsparticles/confetti": "4.6.0",
-    "phaser": "4.2.1",
+    "phaser": "4.3.0",
     "phaser-jsx": "1.0.6"
   },
   "devDependencies": {
