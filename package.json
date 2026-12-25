@@ -35,7 +35,7 @@
     "lint-staged": "17.7.1",
     "prettier": "3.10.3",
     "ts-node": "10.9.2",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "vite": "8.4.5",
     "vite-plugin-html": "3.2.2",
     "yargs": "18.2.1"
