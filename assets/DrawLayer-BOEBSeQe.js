@@ -1,0 +1,1 @@
+var e;{let t=e||={};t[t.BackgroundElement=0]=`BackgroundElement`,t[t.BackgroundDraw=1]=`BackgroundDraw`,t[t.BackgroundMask=2]=`BackgroundMask`,t[t.CanvasSetup=3]=`CanvasSetup`,t[t.PluginContent=4]=`PluginContent`,t[t.Particles=5]=`Particles`,t[t.CanvasCleanup=6]=`CanvasCleanup`,t[t.Foreground=7]=`Foreground`}export{e as t};
